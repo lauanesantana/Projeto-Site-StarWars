@@ -1,0 +1,383 @@
+
+body.main-body { 
+    background-image: url(image.png);
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-image: url('https://i.pinimg.com/originals/6a/30/f9/6a30f9fe570456ba2d43db7ee283af10.gif');
+    margin: 0;
+    padding: 0; 
+    position: relative; 
+    min-height: 100vh; 
+    display: flex; 
+    justify-content: center;  
+    align-items: center; 
+    text-shadow: 0.07em 0.07em 0.05em black; 
+    flex-direction: column;
+    overflow: auto;
+}
+
+html, body { 
+    margin: 0; 
+    padding: 0; 
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column; 
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-image: url('https://i.pinimg.com/originals/6a/30/f9/6a30f9fe570456ba2d43db7ee283af10.gif');
+}
+
+*{ 
+    box-sizing: border-box;
+}
+
+nav { 
+    background-color:rgb(0, 0, 0);
+    border-radius: 20px;
+    font-family: 'StarWars';
+    /*font-size: 3px;*/
+}
+
+
+h1, p {
+    position: relative;
+    z-index: 1; 
+}
+
+
+.slowme {
+    background: url('https://i.pinimg.com/originals/6a/30/f9/6a30f9fe570456ba2d43db7ee283af10.gif') 0 0 no-repeat;
+    background-size: 2400%;
+    animation: anim-ss steps(23) 1s infinite;
+}
+
+@keyframes anim-ss {
+     0% {background-position: 0%;}; 
+    100% {background-position: 100%;};
+}
+
+
+@font-face { 
+    font-family: 'StarWars';
+    src: url("../FonteLetra/Starjedi.ttf");
+}
+
+
+h1, p {
+    position: relative;
+    z-index: 1; 
+}
+
+.slowme {
+    background: url('https://i.pinimg.com/originals/6a/30/f9/6a30f9fe570456ba2d43db7ee283af10.gif') 0 0 no-repeat;
+    background-size: 2400%;
+    animation: anim-ss steps(23) 1s infinite;
+}
+
+.sw-font {
+    font-family: 'StarWars';
+}
+
+h1 { 
+    font-size: 130px;
+    font-family: 'StarWars';
+    text-align: center;
+    justify-content: center;
+    color: #f4c542;
+    text-shadow: 0.1em 0.1em 0.05em #000000
+}
+
+.list-group-item {
+    cursor: pointer;
+}
+
+.list-group-item:hover {
+    background: #000000;
+}
+
+.nav-link {
+    transition: all 0.3s ease-in-out; 
+    position: relative;
+    overflow: hidden; 
+    padding: 5px 5px;
+    color: rgb(0, 0, 0); 
+    font-size: 25px;
+    border-radius: 20px;
+}
+
+
+.nav-link:hover {
+    color: #f4c542; 
+    background: #000000; 
+    transform: scale(1.1); 
+}
+
+
+.nav-link:hover::before {
+    content: ''; 
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    border-radius: 2px solid #f4c542; 
+    z-index: -1; 
+    animation: pulse 2s infinite; 
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 0.7; }
+    50% { transform: scale(1.2); opacity: 1; }
+    100% { transform: scale(1); opacity: 0.7; }
+}
+
+.modal-content {
+    background-color: #0a0a0a !important;
+    color: #f8f8f8 !important;
+    border: 3px solid #f4c542; 
+    box-shadow: 0 0 25px #f4c542, 0 0 40px #f4c542 inset;
+    border-radius: 10px;
+    font-family: Arial, sans-serif; 
+    transition: all 0.3s ease-in-out; 
+}
+
+.modal-title {
+    font-family: 'StarWars', sans-serif !important;
+    color: #f4c542; 
+    text-shadow: 0 0 10px #f4c542;
+    letter-spacing: 2px;
+}
+
+.modal-body p strong {
+    color: #f4c542; 
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+/*body#secondary-page { 
+    background-image: url(../Imagens/ImagemFundoCeu.jpeg);
+}*/
+
+.slowme body#secundary-page{ 
+    background: url(../Imagens/Ceuestrelado.gif);
+}
+.nav-link {
+    color: #000000 !important;
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #000;
+    color: #f7ed34 !important;
+    transform: scale(1.1);
+}
+
+nav { 
+    font-size: 1.2rem;
+    border-radius: 0px;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 60px;
+    }
+    
+    .nav-link {
+        text-align: center;
+        margin: 10px 0;
+        font-size: 20px;
+    }
+
+    body {
+        height: auto;
+        min-height: 100vh;
+    }
+}
+
+
+.navbar-dark .nav-link {
+    color: #f4c542 !important;
+    font-size: 20px !important;
+}
+
+.navbar-dark .nav-link:hover {
+    color: #ffffff !important;
+    background-color: #000000;
+}
+
+
+.navbar-toggler {
+    border: 2px solid #f4c542 !important;
+    background-color: rgba(244, 197, 66, 0.1);
+}
+
+
+@media (max-width: 992px) {
+    .navbar-collapse {
+        background-color: rgba(0, 0, 0, 0.9);
+        padding: 20px;
+        border-radius: 10px;
+        border: 1px solid #f4c542;
+        margin-top: 10px;
+    }
+}
+
+nav.navbar { 
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+
+.nav-link {
+    color: #f4c542; 
+    font-size: 25px;
+    font-family: 'StarWars', sans-serif;
+    transition: 0.3s;
+}
+
+
+.navbar-toggler {
+    border: 2px solid #f4c542;
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(244, 197, 66, 1)' stroke-width='2' stroke-linecap='round' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E") !important;
+}
+
+
+.star-wars-crawl {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+    perspective: 400px; 
+    color: #f4c542;
+    font-family: 'StarWars', sans-serif;
+}
+
+.crawl-content {
+    position: absolute;
+    top: 100%;
+    animation: crawl 15s linear forwards;
+    text-align: center;
+    width: 80%;
+}
+
+@keyframes crawl {
+    0% { top: 100%; transform: rotateX(20deg) translateY(0); }
+    100% { top: -150%; transform: rotateX(25deg) translateY(-500px); }
+}
+
+nav.navbar { 
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    margin: 10px;
+    padding: 10px 20px;
+    display: flex;
+}
+
+.nav-link { 
+    color: #f4c542; 
+    font-family: 'StarWars', sans-serif;
+    font-size: 1.5rem;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+@media (min-width: 992px) {
+    .collapse.navbar-collapse {
+        display: flex;
+        flex-basis: auto;
+    }
+    
+    .navbar-toggler {
+        display: none; 
+    }
+}
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background-color: rgba(0, 0, 0, 0.95);
+        border: 1px solid #f4c542;
+        border-radius: 10px;
+        padding: 20px;
+        margin-top: 15px;
+    }
+}
+
+body.secondary-body {
+    display: block; 
+    padding-top: 20px;
+}
+
+container.paragrafo { 
+    font-size: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+.main-footer {
+    flex-shrink: 0; 
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    border-top: 2px solid #f4c542;
+    color: #f4c542;
+    padding: 20px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    z-index: 10;
+}
+main, .container.paragrafo {
+    flex: 1 0 auto; 
+}
+body.main-body, body.secondary-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+    margin: 0;
+}
+.content-wrapper {
+    flex: 1 0 auto; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    /*padding-bottom: 50px; */
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh; 
+    display: flex;
+   
+}
+
+body.main-body {
+    background-image: url('https://i.pinimg.com/originals/6a/30/f9/6a30f9fe570456ba2d43db7ee283af10.gif');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+.content-wrapper {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+}
+
+.main-footer {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    border-top: 2px solid #f4c542;
+    color: #f4c542;
+    padding: 20px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    flex-shrink: 0; 
+}
